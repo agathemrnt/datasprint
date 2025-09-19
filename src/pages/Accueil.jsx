@@ -113,7 +113,7 @@ export default function Accueil() {
   </p>
     <h3>Visualisation</h3>
   <div className="rapport-graphique">
-    <img src="/src/assets/graphiques.png" alt="Graphique illustratif du projet" />
+    <img src="assets/graphiques.png" alt="Graphique illustratif du projet" />
     <p className="caption">Évolution des indicateurs et disparités territoriales</p>
   </div>
 </section>
